@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: rgb(121, 24, 126);
+    color: white;
+    height: 48px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    padding: 12px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #99E1D9;
+    text-align: center;
+    overflow: hidden; /* Prevents scrolling */
+}
+
+.container {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(65vh - 109px); /* Adjusts height to fit within viewport */
+    gap: 25px;
+}
+
+.game {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 36vmin; /* Adjust width to fit within the viewport */
+    height: 36vmin; /* Adjust height to fit within the viewport */
+    position: relative;
+}
+
+.box {
+    width: 10vmin;
+    height: 10vmin;
+    margin: 1vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.4);
+    font-size: 6vmin;
+    color: #32292F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+#reset-btn {
+    margin-top: 2vmin;
+    padding: 1rem;
+    font-size: 1.23rem;
+    background-color: #32292F;
+    color: #99E1D9;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.imgbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgbox img {
+    display: none; /* Hide the image initially */
+    width: 20vmin; /* Adjusted size to fit on screen */
+    height: auto;
+    border-radius: 1rem;
+}
+
+
+/* /* .line {
+    background-color: black;
+    height: 3px;
+    width: 30vw;
+    position: absolute;
+    display: none; /* Hide initially 
+} 
